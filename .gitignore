@@ -1,0 +1,5 @@
+captcha_cnn_model.h5
+hf_captcha_cnn_model.h5
+kaggle_captcha_cnn_model.h5
+/.idea/
+.DS_Store
